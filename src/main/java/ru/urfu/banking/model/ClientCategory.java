@@ -5,7 +5,7 @@ public enum ClientCategory {
     VIP(0.5, "Премиум-зонт"),
     PREMIUM(0.0, "Годовая подписка на сервисы");
 
-    private final double commissionMultiplier; // Доп. поле
+    private final double commissionMultiplier;
     private final String welcomeGift;
 
     ClientCategory(double commissionMultiplier, String welcomeGift) {
